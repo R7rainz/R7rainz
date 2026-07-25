@@ -20,7 +20,7 @@
 - 🏗️ Deep into **LLD & HLD** — building event-driven, microservices-based systems
 - ⚙️ Go & Node.js backends with Kafka, Redis, PostgreSQL and Docker
 - 🧩 Competitive programmer with a strong DSA foundation
-- 🐧 Arch Linux ricer — [featured on It's FOSS](https://itsfoss.com/) for my Hyprland setup
+- 🐧 Arch Linux ricer — [featured on It's FOSS](https://itsfoss.com/best-hyprland-dotfiles/#10-rainz%E2%80%99s-hyprland) for my Hyprland setup
 - ⌨️ Top **0.01%** globally in typing speed (150+ WPM)
 
 ---
