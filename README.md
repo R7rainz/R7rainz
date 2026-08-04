@@ -78,19 +78,6 @@
 
 ---
 
-### 🔧 Featured Projects
-
-**[PulseOps](https://github.com/R7rainz)** — Self-hosted infra monitoring platform
-> Go ping engine with a goroutine worker pool over Kafka, event-driven webhook alerting via Redis + BullMQ, and a 7-service Dockerized microservices architecture with Prisma-backed incident tracking.
-
-**[AuraMail](https://github.com/R7rainz)** — AI placement-email analyzer
-> Go (Chi) backend with SSE streaming, Gmail sync via Google OAuth 2.0, and GPT-4 Mini extracting structured data into 10 auto-classified categories, plus one-click Calendar sync.
-
-**[Github-Banners](https://github.com/R7rainz)** — Dynamic banner generation service
-> Scalable Go microservices backend using Kafka as a broker for async, event-driven processing under high concurrency.
-
----
-
 ### 🤝 Let's Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-282828?style=for-the-badge&logo=linkedin&logoColor=83a598)](https://www.linkedin.com/in/ronak-kamboj)
