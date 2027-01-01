@@ -16,4 +16,4 @@ I build products end to end: React and Next.js on the front, Go and Node.js serv
 
 Outside work, I customise Linux desktops (my Hyprland setup was [featured on It's FOSS](https://itsfoss.com/best-hyprland-dotfiles/#10-rainz%E2%80%99s-hyprland)) and type [a bit too fast](https://monkeytype.com/profile/RAINZ7).
 
-[Portfolio](https://rainzolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/ronak-kamboj) · [Twitter](https://twitter.com/RAINZ_2607)
+[Portfolio](https://rainzolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/ronak-kamboj) · [Twitter](https://twitter.com/RAINZ_2607) · [Email](mailto:ronakkamboj26@gmail.com)
